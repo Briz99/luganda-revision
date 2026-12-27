@@ -1,0 +1,298 @@
+{
+  "lesson": 2,
+  "title": "Se présenter et compter",
+  "cards": [
+    {
+      "id": "l2_nze",
+      "type": "flashcard",
+      "front": "Comment dit-on « je suis Pickles » ?",
+      "back": "Nze Pickles : Nze (« moi, je suis ») suivi du prénom."
+    },
+    {
+      "id": "l2_france",
+      "type": "flashcard",
+      "front": "Comment dit-on « je viens de France » ?",
+      "back": "Nva mu Bufalansa."
+    },
+    {
+      "id": "l2_france_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Nva mu Bufalansa » ?",
+      "back": "Je viens de France."
+    },
+    {
+      "id": "l2_habiter",
+      "type": "flashcard",
+      "front": "Comment dit-on « j’habite à Namanve » ?",
+      "back": "Nsula e Namanve."
+    },
+    {
+      "id": "l2_habiter_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Nsula e Namanve » ?",
+      "back": "J’habite à Namanve."
+    },
+    {
+      "id": "l2_cafe",
+      "type": "flashcard",
+      "front": "Comment dit-on « je travaille dans le café » ?",
+      "back": "Nkola mu mmwanyi. Tournure à faire confirmer par un locuteur en priorité."
+    },
+    {
+      "id": "l2_emmwanyi_kaawa",
+      "type": "flashcard",
+      "front": "Quelle différence entre emmwanyi et kaawa ?",
+      "back": "Emmwanyi : le café en grains (la plante, la culture). Kaawa : le café en boisson."
+    },
+    {
+      "id": "l2_apprendre",
+      "type": "flashcard",
+      "front": "Comment dit-on « je veux apprendre le luganda » ?",
+      "back": "Njagala okuyiga Oluganda."
+    },
+    {
+      "id": "l2_apprendre_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Njagala okuyiga Oluganda » ?",
+      "back": "Je veux apprendre le luganda."
+    },
+    {
+      "id": "l2_enchante",
+      "type": "flashcard",
+      "front": "Comment dit-on « enchanté de te voir » ?",
+      "back": "Nsanyuse okukulaba."
+    },
+    {
+      "id": "l2_enchante_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Nsanyuse okukulaba » ?",
+      "back": "Enchanté de te voir."
+    },
+    {
+      "id": "l2_incompris",
+      "type": "flashcard",
+      "front": "Comment dit-on « je n’ai pas compris » ?",
+      "back": "Sikitegedde."
+    },
+    {
+      "id": "l2_incompris_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Sikitegedde » ?",
+      "back": "Je n’ai pas compris."
+    },
+    {
+      "id": "l2_svp",
+      "type": "flashcard",
+      "front": "Comment dit-on « s’il vous plaît » ?",
+      "back": "Nkwegayiridde."
+    },
+    {
+      "id": "l2_svp_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Nkwegayiridde » ?",
+      "back": "S’il vous plaît."
+    },
+    {
+      "id": "l2_prix",
+      "type": "flashcard",
+      "front": "Comment demande-t-on le prix ?",
+      "back": "Ssente mmeka ? (littéralement : combien d’argent ?). Utile au marché et en boda, où l’on peut négocier."
+    },
+    {
+      "id": "l2_prix_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Ssente mmeka ? » ?",
+      "back": "Combien ça coûte ?"
+    },
+    {
+      "id": "l2_nombre_1",
+      "type": "flashcard",
+      "front": "Comment dit-on 1 en luganda ?",
+      "back": "emu"
+    },
+    {
+      "id": "l2_nombre_2",
+      "type": "flashcard",
+      "front": "Comment dit-on 2 en luganda ?",
+      "back": "bbiri"
+    },
+    {
+      "id": "l2_nombre_3",
+      "type": "flashcard",
+      "front": "Comment dit-on 3 en luganda ?",
+      "back": "ssatu"
+    },
+    {
+      "id": "l2_nombre_4",
+      "type": "flashcard",
+      "front": "Comment dit-on 4 en luganda ?",
+      "back": "nnya"
+    },
+    {
+      "id": "l2_nombre_5",
+      "type": "flashcard",
+      "front": "Comment dit-on 5 en luganda ?",
+      "back": "ttaano"
+    },
+    {
+      "id": "l2_nombre_6",
+      "type": "flashcard",
+      "front": "Comment dit-on 6 en luganda ?",
+      "back": "mukaaga"
+    },
+    {
+      "id": "l2_nombre_7",
+      "type": "flashcard",
+      "front": "Comment dit-on 7 en luganda ?",
+      "back": "musanvu"
+    },
+    {
+      "id": "l2_nombre_8",
+      "type": "flashcard",
+      "front": "Comment dit-on 8 en luganda ?",
+      "back": "munaana"
+    },
+    {
+      "id": "l2_nombre_9",
+      "type": "flashcard",
+      "front": "Comment dit-on 9 en luganda ?",
+      "back": "mwenda"
+    },
+    {
+      "id": "l2_nombre_10",
+      "type": "flashcard",
+      "front": "Comment dit-on 10 en luganda ?",
+      "back": "kkumi"
+    },
+    {
+      "id": "l2_q_france",
+      "type": "quiz",
+      "question": "Comment dit-on « je viens de France » ?",
+      "options": [
+        "Nva mu Bufalansa",
+        "Nsula e Namanve",
+        "Nkola mu mmwanyi",
+        "Njagala okuyiga Oluganda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nva mu Bufalansa : je viens de France."
+    },
+    {
+      "id": "l2_q_habiter",
+      "type": "quiz",
+      "question": "Que signifie « Nsula e Namanve » ?",
+      "options": [
+        "J’habite à Namanve",
+        "Je viens de Namanve",
+        "Je travaille à Namanve",
+        "Je vais à Namanve"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nsula veut dire « j’habite » : Nsula e Namanve, j’habite à Namanve."
+    },
+    {
+      "id": "l2_q_prix",
+      "type": "quiz",
+      "question": "Tu veux connaître un prix. Que demandes-tu ?",
+      "options": [
+        "Ssente mmeka ?",
+        "Oli otya ?",
+        "Sikitegedde",
+        "Nsonyiwa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ssente mmeka ? : combien ça coûte ?"
+    },
+    {
+      "id": "l2_q_incompris",
+      "type": "quiz",
+      "question": "Que dis-tu quand tu n’as pas compris ?",
+      "options": [
+        "Sikitegedde",
+        "Nsonyiwa",
+        "Kale",
+        "Nedda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sikitegedde : je n’ai pas compris."
+    },
+    {
+      "id": "l2_q_ttaano",
+      "type": "quiz",
+      "question": "Que signifie « ttaano » ?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ttaano : 5. Pour 3, on dit ssatu ; pour 4, nnya ; pour 6, mukaaga."
+    },
+    {
+      "id": "l2_q_musanvu",
+      "type": "quiz",
+      "question": "Quel nombre est « musanvu » ?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Musanvu : 7. Mukaaga est 6, munaana est 8, mwenda est 9."
+    },
+    {
+      "id": "l2_q_quatre",
+      "type": "quiz",
+      "question": "Comment dit-on 4 ?",
+      "options": [
+        "nnya",
+        "ssatu",
+        "bbiri",
+        "emu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nnya : 4. Emu 1, bbiri 2, ssatu 3."
+    },
+    {
+      "id": "l2_q_dix",
+      "type": "quiz",
+      "question": "Comment dit-on 10 ?",
+      "options": [
+        "kkumi",
+        "mwenda",
+        "munaana",
+        "mukaaga"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kkumi : 10. Mwenda est 9, munaana 8, mukaaga 6."
+    },
+    {
+      "id": "l2_q_emmwanyi",
+      "type": "quiz",
+      "question": "Quel mot désigne le café en grains ?",
+      "options": [
+        "emmwanyi",
+        "kaawa",
+        "ssente",
+        "Oluganda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Emmwanyi : le café en grains. Kaawa est la boisson, ssente l’argent."
+    },
+    {
+      "id": "l2_q_apprendre",
+      "type": "quiz",
+      "question": "Comment dit-on « je veux apprendre le luganda » ?",
+      "options": [
+        "Njagala okuyiga Oluganda",
+        "Nsanyuse okukulaba",
+        "Nkwegayiridde",
+        "Weeraba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Njagala okuyiga Oluganda : je veux apprendre le luganda."
+    }
+  ]
+}

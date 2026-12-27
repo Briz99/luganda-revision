@@ -1,0 +1,223 @@
+{
+  "lesson": 1,
+  "title": "Salutations et politesse",
+  "cards": [
+    {
+      "id": "l1_bonjour_matin",
+      "type": "flashcard",
+      "front": "Comment dit-on « bonjour » le matin ?",
+      "back": "Wasuze otya ? (littéralement : as-tu bien dormi ?). On répond : Nsuze bulungi."
+    },
+    {
+      "id": "l1_bonjour_matin_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Wasuze otya ? » ?",
+      "back": "Bonjour, le matin (as-tu bien dormi ?). On répond : Nsuze bulungi."
+    },
+    {
+      "id": "l1_reponse_matin",
+      "type": "flashcard",
+      "front": "Que répond-on à « Wasuze otya ? » ?",
+      "back": "Nsuze bulungi : j’ai bien dormi."
+    },
+    {
+      "id": "l1_bonjour_journee",
+      "type": "flashcard",
+      "front": "Comment dit-on « bonjour » l’après-midi ?",
+      "back": "Osiibye otya ? On répond : Nsiibye bulungi."
+    },
+    {
+      "id": "l1_bonjour_journee_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Osiibye otya ? » ?",
+      "back": "Bonjour, dans la journée. On répond : Nsiibye bulungi."
+    },
+    {
+      "id": "l1_reponse_journee",
+      "type": "flashcard",
+      "front": "Que répond-on à « Osiibye otya ? » ?",
+      "back": "Nsiibye bulungi : j’ai passé une bonne journée."
+    },
+    {
+      "id": "l1_comment_vas_tu",
+      "type": "flashcard",
+      "front": "Comment dit-on « comment vas-tu ? » ?",
+      "back": "Oli otya ? On répond : Gyendi."
+    },
+    {
+      "id": "l1_comment_vas_tu_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Oli otya ? » ?",
+      "back": "Comment vas-tu ? On répond : Gyendi."
+    },
+    {
+      "id": "l1_gyendi",
+      "type": "flashcard",
+      "front": "Que signifie « Gyendi » ?",
+      "back": "Ça va : la réponse à « Oli otya ? »."
+    },
+    {
+      "id": "l1_gyebale",
+      "type": "flashcard",
+      "front": "Que signifie « Gyebale ko » ?",
+      "back": "Une salutation générale, proche de « bonjour, bravo pour ton travail ». On répond : Weebale."
+    },
+    {
+      "id": "l1_au_revoir",
+      "type": "flashcard",
+      "front": "Comment dit-on « au revoir » ?",
+      "back": "Weeraba."
+    },
+    {
+      "id": "l1_au_revoir_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Weeraba » ?",
+      "back": "Au revoir."
+    },
+    {
+      "id": "l1_ssebo_nnyabo",
+      "type": "flashcard",
+      "front": "Quels mots de respect pour un homme et pour une femme ?",
+      "back": "Ssebo (monsieur) et Nnyabo (madame). On les ajoute en fin de phrase."
+    },
+    {
+      "id": "l1_merci",
+      "type": "flashcard",
+      "front": "Comment dit-on « merci beaucoup » ?",
+      "back": "Webale nnyo."
+    },
+    {
+      "id": "l1_merci_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Webale nnyo » ?",
+      "back": "Merci beaucoup."
+    },
+    {
+      "id": "l1_pardon",
+      "type": "flashcard",
+      "front": "Comment dit-on « pardon, excusez-moi » ?",
+      "back": "Nsonyiwa."
+    },
+    {
+      "id": "l1_oui_non",
+      "type": "flashcard",
+      "front": "Comment dit-on « oui » et « non » ?",
+      "back": "Yee (oui) et Nedda (non)."
+    },
+    {
+      "id": "l1_kale",
+      "type": "flashcard",
+      "front": "Que signifie « Kale » ?",
+      "back": "D’accord, ok."
+    },
+    {
+      "id": "l1_prononciation_lettres",
+      "type": "flashcard",
+      "front": "Comment se prononcent c, g et ny ?",
+      "back": "c se lit « tch », g est toujours dur (comme dans « gare »), ny se lit « gn » (comme dans « agneau »)."
+    },
+    {
+      "id": "l1_prononciation_doubles",
+      "type": "flashcard",
+      "front": "Que change une voyelle ou une consonne doublée ?",
+      "back": "Une voyelle doublée est longue (weebale) et une consonne doublée est appuyée (ssebo, nnyabo). La durée compte : elle peut changer le mot."
+    },
+    {
+      "id": "l1_saluer_d_abord",
+      "type": "flashcard",
+      "front": "Quel réflexe avant de demander quelque chose à quelqu’un ?",
+      "back": "Saluer d’abord, et attendre la réponse. Passer directement à la demande est mal vu."
+    },
+    {
+      "id": "l1_q_matin",
+      "type": "quiz",
+      "question": "Le matin, un voisin te dit « Wasuze otya ? ». Que réponds-tu ?",
+      "options": [
+        "Nsuze bulungi",
+        "Nsiibye bulungi",
+        "Weeraba",
+        "Nsonyiwa"
+      ],
+      "correctIndex": 0,
+      "explanation": "« Wasuze otya ? » demande si tu as bien dormi : on répond Nsuze bulungi. Nsiibye bulungi répond à la salutation de la journée."
+    },
+    {
+      "id": "l1_q_journee",
+      "type": "quiz",
+      "question": "Quelle salutation convient en pleine journée ?",
+      "options": [
+        "Osiibye otya ?",
+        "Wasuze otya ?",
+        "Weeraba",
+        "Kale"
+      ],
+      "correctIndex": 0,
+      "explanation": "Osiibye otya ? se dit dans la journée ; Wasuze otya ? plutôt le matin."
+    },
+    {
+      "id": "l1_q_au_revoir",
+      "type": "quiz",
+      "question": "Que dis-tu en quittant quelqu’un ?",
+      "options": [
+        "Weeraba",
+        "Gyebale ko",
+        "Nsonyiwa",
+        "Yee"
+      ],
+      "correctIndex": 0,
+      "explanation": "Weeraba veut dire au revoir. Gyebale ko est une salutation."
+    },
+    {
+      "id": "l1_q_ssebo",
+      "type": "quiz",
+      "question": "Que veut dire « Ssebo » ?",
+      "options": [
+        "Monsieur",
+        "Madame",
+        "Merci",
+        "Pardon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ssebo s’adresse à un homme (monsieur), Nnyabo à une femme (madame)."
+    },
+    {
+      "id": "l1_q_merci",
+      "type": "quiz",
+      "question": "Comment dit-on « merci beaucoup » ?",
+      "options": [
+        "Webale nnyo",
+        "Nsonyiwa",
+        "Gyendi",
+        "Nedda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Webale nnyo : merci beaucoup. Nsonyiwa veut dire pardon."
+    },
+    {
+      "id": "l1_q_pardon",
+      "type": "quiz",
+      "question": "Tu bouscules quelqu’un. Que dis-tu ?",
+      "options": [
+        "Nsonyiwa",
+        "Webale nnyo",
+        "Weeraba",
+        "Yee"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nsonyiwa : pardon, excusez-moi."
+    },
+    {
+      "id": "l1_q_gyendi",
+      "type": "quiz",
+      "question": "Que réponds-tu à « Oli otya ? » pour dire que tu vas bien ?",
+      "options": [
+        "Gyendi",
+        "Nsuze bulungi",
+        "Weeraba",
+        "Nedda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gyendi : ça va. Nsuze bulungi répond plutôt à « Wasuze otya ? »."
+    }
+  ]
+}
