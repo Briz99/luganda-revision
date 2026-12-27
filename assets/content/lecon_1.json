@@ -84,12 +84,12 @@
       "id": "l1_merci",
       "type": "flashcard",
       "front": "Comment dit-on « merci beaucoup » ?",
-      "back": "Webale nnyo."
+      "back": "Weebale nnyo."
     },
     {
       "id": "l1_merci_inv",
       "type": "flashcard",
-      "front": "Que signifie « Webale nnyo » ?",
+      "front": "Que signifie « Weebale nnyo » ?",
       "back": "Merci beaucoup."
     },
     {
@@ -185,13 +185,13 @@
       "type": "quiz",
       "question": "Comment dit-on « merci beaucoup » ?",
       "options": [
-        "Webale nnyo",
+        "Weebale nnyo",
         "Nsonyiwa",
         "Gyendi",
         "Nedda"
       ],
       "correctIndex": 0,
-      "explanation": "Webale nnyo : merci beaucoup. Nsonyiwa veut dire pardon."
+      "explanation": "Weebale nnyo : merci beaucoup. Nsonyiwa veut dire pardon."
     },
     {
       "id": "l1_q_pardon",
@@ -199,7 +199,7 @@
       "question": "Tu bouscules quelqu’un. Que dis-tu ?",
       "options": [
         "Nsonyiwa",
-        "Webale nnyo",
+        "Weebale nnyo",
         "Weeraba",
         "Yee"
       ],

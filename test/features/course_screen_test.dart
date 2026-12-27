@@ -10,7 +10,7 @@ import '../helpers/fakes.dart';
 
 void main() {
   final lessons = [
-    for (var n = 1; n <= 2; n++)
+    for (var n = 1; n <= 3; n++)
       CourseLesson.parse(
         n,
         File('assets/course/lecon_$n.md').readAsStringSync(),

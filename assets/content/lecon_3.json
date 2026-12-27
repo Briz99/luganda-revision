@@ -1,0 +1,491 @@
+{
+  "lesson": 3,
+  "title": "Au marché et en boda",
+  "cards": [
+    {
+      "id": "l3_akatale",
+      "type": "flashcard",
+      "front": "Que signifie « akatale » ?",
+      "back": "Le marché. Akatale kali wa ? : où est le marché ?"
+    },
+    {
+      "id": "l3_combien_ceci",
+      "type": "flashcard",
+      "front": "Comment dit-on « combien coûte ceci ? » ?",
+      "back": "Kino kigula ssente mmeka ?"
+    },
+    {
+      "id": "l3_combien_ceci_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Kino kigula ssente mmeka ? » ?",
+      "back": "Combien coûte ceci ?"
+    },
+    {
+      "id": "l3_trop_cher",
+      "type": "flashcard",
+      "front": "Comment dit-on « c’est trop cher » ?",
+      "back": "Kya bbeeyi nnyo."
+    },
+    {
+      "id": "l3_trop_cher_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Kya bbeeyi nnyo » ?",
+      "back": "C’est trop cher."
+    },
+    {
+      "id": "l3_baisse",
+      "type": "flashcard",
+      "front": "Comment dit-on « baisse un peu le prix » ?",
+      "back": "Salako."
+    },
+    {
+      "id": "l3_baisse_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Salako » ?",
+      "back": "Baisse un peu le prix."
+    },
+    {
+      "id": "l3_je_ne_veux_pas",
+      "type": "flashcard",
+      "front": "Comment dit-on « je ne veux pas » ?",
+      "back": "Saagala."
+    },
+    {
+      "id": "l3_je_ne_veux_pas_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Saagala » ?",
+      "back": "Je ne veux pas."
+    },
+    {
+      "id": "l3_pas_argent",
+      "type": "flashcard",
+      "front": "Comment dit-on « je n’ai pas beaucoup d’argent » ?",
+      "back": "Sirina ssente nnyingi. Sans nnyingi : Sirina ssente, je n’ai pas d’argent."
+    },
+    {
+      "id": "l3_donne_eau",
+      "type": "flashcard",
+      "front": "Comment dit-on « donne-moi de l’eau » ?",
+      "back": "Mpaayo ku mazzi."
+    },
+    {
+      "id": "l3_donne_eau_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Mpaayo ku mazzi » ?",
+      "back": "Donne-moi (un peu) d’eau."
+    },
+    {
+      "id": "l3_donne_cafe",
+      "type": "flashcard",
+      "front": "Comment dit-on « donne-moi du café » ?",
+      "back": "Mpaayo ku kaawa."
+    },
+    {
+      "id": "l3_donne_cafe_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Mpaayo ku kaawa » ?",
+      "back": "Donne-moi du café."
+    },
+    {
+      "id": "l3_nsabayo",
+      "type": "flashcard",
+      "front": "Quelle formule, plus polie que Mpaayo, pour demander quelque chose ?",
+      "back": "Nsabayo ku… : je demande un peu de… Exemple : Nsabayo ku mazzi."
+    },
+    {
+      "id": "l3_amazzi",
+      "type": "flashcard",
+      "front": "Pourquoi faut-il bien appuyer le zz de « amazzi » ?",
+      "back": "Amazzi veut dire « eau ». Avec un seul z, amazi veut dire « excréments »."
+    },
+    {
+      "id": "l3_aliments",
+      "type": "flashcard",
+      "front": "Que désignent amatooke, omuceere, ennyama et enkoko ?",
+      "back": "Amatooke : bananes vertes à cuire. Omuceere : riz. Ennyama : viande. Enkoko : poulet."
+    },
+    {
+      "id": "l3_aller_a",
+      "type": "flashcard",
+      "front": "Comment dit-on « je veux aller à Namanve » ?",
+      "back": "Njagala okugenda e Namanve."
+    },
+    {
+      "id": "l3_aller_a_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Njagala okugenda e Namanve » ?",
+      "back": "Je veux aller à Namanve."
+    },
+    {
+      "id": "l3_gauche",
+      "type": "flashcard",
+      "front": "Comment dit-on « tourne à gauche » ?",
+      "back": "Kyama ku kkono."
+    },
+    {
+      "id": "l3_gauche_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Kyama ku kkono » ?",
+      "back": "Tourne à gauche."
+    },
+    {
+      "id": "l3_droite",
+      "type": "flashcard",
+      "front": "Comment dit-on « tourne à droite » ?",
+      "back": "Kyama ku ddyo."
+    },
+    {
+      "id": "l3_droite_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Kyama ku ddyo » ?",
+      "back": "Tourne à droite."
+    },
+    {
+      "id": "l3_tout_droit",
+      "type": "flashcard",
+      "front": "Comment dit-on « va tout droit » ?",
+      "back": "Genda butereevu."
+    },
+    {
+      "id": "l3_tout_droit_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Genda butereevu » ?",
+      "back": "Va tout droit."
+    },
+    {
+      "id": "l3_arrete_ici",
+      "type": "flashcard",
+      "front": "Comment dit-on « arrête-toi ici » ?",
+      "back": "Yimirira wano. Souvent, « Wano, ssebo » (ici, monsieur) suffit."
+    },
+    {
+      "id": "l3_arrete_ici_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Yimirira wano » ?",
+      "back": "Arrête-toi ici."
+    },
+    {
+      "id": "l3_doucement",
+      "type": "flashcard",
+      "front": "Comment dit-on « roule doucement » ?",
+      "back": "Vuga mpola mpola."
+    },
+    {
+      "id": "l3_doucement_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Vuga mpola mpola » ?",
+      "back": "Roule (conduis) doucement."
+    },
+    {
+      "id": "l3_devant",
+      "type": "flashcard",
+      "front": "Comment dit-on « juste là devant » ?",
+      "back": "Mu maaso awo."
+    },
+    {
+      "id": "l3_devant_inv",
+      "type": "flashcard",
+      "front": "Que signifie « Mu maaso awo » ?",
+      "back": "Juste là devant."
+    },
+    {
+      "id": "l3_nombre_11",
+      "type": "flashcard",
+      "front": "Comment dit-on 11 en luganda ?",
+      "back": "kkumi n’emu"
+    },
+    {
+      "id": "l3_nombre_15",
+      "type": "flashcard",
+      "front": "Comment dit-on 15 en luganda ?",
+      "back": "kkumi na ttaano"
+    },
+    {
+      "id": "l3_nombre_20",
+      "type": "flashcard",
+      "front": "Comment dit-on 20 en luganda ?",
+      "back": "amakumi abiri"
+    },
+    {
+      "id": "l3_nombre_25",
+      "type": "flashcard",
+      "front": "Comment dit-on 25 en luganda ?",
+      "back": "abiri mu ttaano"
+    },
+    {
+      "id": "l3_nombre_30",
+      "type": "flashcard",
+      "front": "Comment dit-on 30 en luganda ?",
+      "back": "asatu"
+    },
+    {
+      "id": "l3_nombre_40",
+      "type": "flashcard",
+      "front": "Comment dit-on 40 en luganda ?",
+      "back": "ana"
+    },
+    {
+      "id": "l3_nombre_50",
+      "type": "flashcard",
+      "front": "Comment dit-on 50 en luganda ?",
+      "back": "ataano"
+    },
+    {
+      "id": "l3_nombre_60",
+      "type": "flashcard",
+      "front": "Comment dit-on 60 en luganda ?",
+      "back": "nkaaga"
+    },
+    {
+      "id": "l3_nombre_70",
+      "type": "flashcard",
+      "front": "Comment dit-on 70 en luganda ?",
+      "back": "nsanvu"
+    },
+    {
+      "id": "l3_nombre_80",
+      "type": "flashcard",
+      "front": "Comment dit-on 80 en luganda ?",
+      "back": "kinaana"
+    },
+    {
+      "id": "l3_nombre_90",
+      "type": "flashcard",
+      "front": "Comment dit-on 90 en luganda ?",
+      "back": "kyenda"
+    },
+    {
+      "id": "l3_nombre_100",
+      "type": "flashcard",
+      "front": "Comment dit-on 100 en luganda ?",
+      "back": "kikumi"
+    },
+    {
+      "id": "l3_nombre_500",
+      "type": "flashcard",
+      "front": "Comment dit-on 500 en luganda ?",
+      "back": "bikumi bitaano"
+    },
+    {
+      "id": "l3_nombre_500_inv",
+      "type": "flashcard",
+      "front": "Un vendeur annonce « bikumi bitaano ». Quel est le prix ?",
+      "back": "500 shillings."
+    },
+    {
+      "id": "l3_nombre_1000",
+      "type": "flashcard",
+      "front": "Comment dit-on 1 000 en luganda ?",
+      "back": "lukumi"
+    },
+    {
+      "id": "l3_nombre_1000_inv",
+      "type": "flashcard",
+      "front": "Un vendeur annonce « lukumi ». Quel est le prix ?",
+      "back": "1 000 shillings."
+    },
+    {
+      "id": "l3_nombre_2000",
+      "type": "flashcard",
+      "front": "Comment dit-on 2 000 en luganda ?",
+      "back": "nkumi bbiri"
+    },
+    {
+      "id": "l3_nombre_2000_inv",
+      "type": "flashcard",
+      "front": "Un vendeur annonce « nkumi bbiri ». Quel est le prix ?",
+      "back": "2 000 shillings."
+    },
+    {
+      "id": "l3_nombre_5000",
+      "type": "flashcard",
+      "front": "Comment dit-on 5 000 en luganda ?",
+      "back": "nkumi ttaano"
+    },
+    {
+      "id": "l3_nombre_5000_inv",
+      "type": "flashcard",
+      "front": "Un vendeur annonce « nkumi ttaano ». Quel est le prix ?",
+      "back": "5 000 shillings."
+    },
+    {
+      "id": "l3_nombre_10000",
+      "type": "flashcard",
+      "front": "Comment dit-on 10 000 en luganda ?",
+      "back": "mutwalo gumu"
+    },
+    {
+      "id": "l3_nombre_10000_inv",
+      "type": "flashcard",
+      "front": "Un vendeur annonce « mutwalo gumu ». Quel est le prix ?",
+      "back": "10 000 shillings."
+    },
+    {
+      "id": "l3_nombre_20000",
+      "type": "flashcard",
+      "front": "Comment dit-on 20 000 en luganda ?",
+      "back": "mitwalo ebiri"
+    },
+    {
+      "id": "l3_nombre_20000_inv",
+      "type": "flashcard",
+      "front": "Un vendeur annonce « mitwalo ebiri ». Quel est le prix ?",
+      "back": "20 000 shillings."
+    },
+    {
+      "id": "l3_nombre_50000",
+      "type": "flashcard",
+      "front": "Comment dit-on 50 000 en luganda ?",
+      "back": "mitwalo etaano"
+    },
+    {
+      "id": "l3_nombre_50000_inv",
+      "type": "flashcard",
+      "front": "Un vendeur annonce « mitwalo etaano ». Quel est le prix ?",
+      "back": "50 000 shillings."
+    },
+    {
+      "id": "l3_q_trop_cher",
+      "type": "quiz",
+      "question": "Le vendeur annonce un prix trop élevé. Que dis-tu ?",
+      "options": [
+        "Kya bbeeyi nnyo",
+        "Weeraba",
+        "Genda butereevu",
+        "Nsanyuse okukulaba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kya bbeeyi nnyo : c’est trop cher."
+    },
+    {
+      "id": "l3_q_baisse",
+      "type": "quiz",
+      "question": "Comment demandes-tu une baisse de prix ?",
+      "options": [
+        "Salako",
+        "Yimirira",
+        "Saagala",
+        "Wano"
+      ],
+      "correctIndex": 0,
+      "explanation": "Salako : baisse un peu. Saagala veut dire « je ne veux pas »."
+    },
+    {
+      "id": "l3_q_gauche",
+      "type": "quiz",
+      "question": "Le boda doit tourner à gauche. Que dis-tu ?",
+      "options": [
+        "Kyama ku kkono",
+        "Kyama ku ddyo",
+        "Genda butereevu",
+        "Yimirira wano"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kkono : gauche. Ddyo : droite."
+    },
+    {
+      "id": "l3_q_arret",
+      "type": "quiz",
+      "question": "Tu es arrivé. Que dis-tu au chauffeur de boda ?",
+      "options": [
+        "Wano, ssebo",
+        "Tugende",
+        "Mu maaso awo",
+        "Vuga mpola mpola"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wano, ssebo : ici, monsieur. Tugende veut dire « allons-y »."
+    },
+    {
+      "id": "l3_q_vite",
+      "type": "quiz",
+      "question": "Le boda roule trop vite. Que dis-tu ?",
+      "options": [
+        "Vuga mpola mpola",
+        "Genda butereevu",
+        "Salako",
+        "Njagala okugenda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mpola mpola : doucement."
+    },
+    {
+      "id": "l3_q_5000",
+      "type": "quiz",
+      "question": "Un trajet coûte « nkumi ttaano ». Combien ?",
+      "options": [
+        "5 000 shillings",
+        "2 000 shillings",
+        "500 shillings",
+        "50 000 shillings"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nkumi ttaano : 5 × 1 000."
+    },
+    {
+      "id": "l3_q_10000",
+      "type": "quiz",
+      "question": "Quel montant est « mutwalo gumu » ?",
+      "options": [
+        "10 000 shillings",
+        "1 000 shillings",
+        "100 000 shillings",
+        "20 000 shillings"
+      ],
+      "correctIndex": 0,
+      "explanation": "Omutwalo compte les dizaines de milliers ; gumu veut dire « un »."
+    },
+    {
+      "id": "l3_q_20000",
+      "type": "quiz",
+      "question": "Quel montant est « mitwalo ebiri » ?",
+      "options": [
+        "20 000 shillings",
+        "2 000 shillings",
+        "200 shillings",
+        "12 000 shillings"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deux dizaines de milliers."
+    },
+    {
+      "id": "l3_q_soixante",
+      "type": "quiz",
+      "question": "Quel nombre est « nkaaga » ?",
+      "options": [
+        "60",
+        "6",
+        "70",
+        "600"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nkaaga : 60. Mukaaga est 6, nsanvu 70, lukaaga 600."
+    },
+    {
+      "id": "l3_q_25",
+      "type": "quiz",
+      "question": "Comment dit-on 25 ?",
+      "options": [
+        "abiri mu ttaano",
+        "kkumi na ttaano",
+        "ataano mu bbiri",
+        "amakumi abiri"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au-delà de 20, on relie avec mu : abiri mu ttaano. Kkumi na ttaano est 15."
+    },
+    {
+      "id": "l3_q_eau",
+      "type": "quiz",
+      "question": "Comment demandes-tu de l’eau ?",
+      "options": [
+        "Mpaayo ku mazzi",
+        "Mpaayo ku kaawa",
+        "Saagala mazzi",
+        "Mazzi wano"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mpaayo ku… : donne-moi un peu de…"
+    }
+  ]
+}

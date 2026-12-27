@@ -72,7 +72,7 @@
       "id": "l2_incompris",
       "type": "flashcard",
       "front": "Comment dit-on « je n’ai pas compris » ?",
-      "back": "Sikitegedde."
+      "back": "Sikitegedde (« je ne l’ai pas compris »). On entend aussi Sitegedde."
     },
     {
       "id": "l2_incompris_inv",
@@ -84,13 +84,13 @@
       "id": "l2_svp",
       "type": "flashcard",
       "front": "Comment dit-on « s’il vous plaît » ?",
-      "back": "Nkwegayiridde."
+      "back": "Nkwegayiridde : très insistant, au sens de « je t’en supplie ». Pour demander simplement : Nsaba… (« je demande… »)."
     },
     {
       "id": "l2_svp_inv",
       "type": "flashcard",
       "front": "Que signifie « Nkwegayiridde » ?",
-      "back": "S’il vous plaît."
+      "back": "S’il vous plaît, en insistant (« je t’en supplie »)."
     },
     {
       "id": "l2_prix",
