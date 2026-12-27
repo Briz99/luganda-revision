@@ -4,7 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:luganda_revision/core/course/course_index.dart';
 
 List<CourseLesson> loadLessons() => [
-  for (var n = 1; n <= 2; n++)
+  for (var n = 1; n <= 3; n++)
     CourseLesson.parse(n, File('assets/course/lecon_$n.md').readAsStringSync()),
 ];
 

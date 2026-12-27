@@ -25,10 +25,16 @@ class MarkdownView extends StatelessWidget {
   }
 }
 
-/// Thousands separators become non-breaking, so that "2 650" is never cut at
-/// the end of a line.
-String _keepNumbersWhole(String markdown) =>
-    markdown.replaceAll(RegExp(r'(?<=\d) (?=\d{3}(?!\d))'), '\u202F');
+/// Thousands separators and French punctuation spaces become non-breaking, so
+/// that "2 650", "« mot »" and "mmeka ?" are never cut at the end of a line.
+String _keepNumbersWhole(String markdown) => markdown
+    .replaceAll(RegExp(r'(?<=\d) (?=\d{3}(?!\d))'), '\u202F')
+    .replaceAll('« ', '«\u00A0')
+    .replaceAll(' »', '\u00A0»')
+    .replaceAllMapped(
+      RegExp(r'(?<=\S) ([?!;:])'),
+      (match) => '\u00A0${match[1]}',
+    );
 
 class _Block extends StatelessWidget {
   const new({required this.element});

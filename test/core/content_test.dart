@@ -20,8 +20,8 @@ void main() {
   int lessonOf(File file) =>
       int.parse(RegExp(r'lecon_(\d+)').firstMatch(file.path)!.group(1)!);
 
-  test('lessons 1 and 2 each have a file', () {
-    expect(files.map(lessonOf), containsAll(<int>[1, 2]));
+  test('lessons 1 to 3 each have a file', () {
+    expect(files.map(lessonOf), containsAll(<int>[1, 2, 3]));
   });
 
   test('every lesson file parses and carries cards of its lesson', () {

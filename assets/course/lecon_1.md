@@ -1,8 +1,8 @@
 # Leçon 1 : Salutations et politesse
 
-En Ouganda, on salue toujours avant de demander quoi que ce soit. Les salutations sont donc le meilleur point de départ, et la langue qui t'ouvrira le plus de portes à Kampala et à Namanve est le **luganda**. L'anglais reste la langue du travail.
+En Ouganda, on salue toujours avant de demander quoi que ce soit. Les salutations sont donc le meilleur point de départ, et la langue qui t’ouvrira le plus de portes à Kampala et à Namanve est le **luganda**. L’anglais reste la langue du travail.
 
-> Ce cours est écrit sans locuteur natif. Chaque fiche affiche « À valider avec un locuteur » tant qu'une personne qui parle luganda ne l'a pas confirmée.
+> Ce cours est écrit sans locuteur natif. Chaque fiche affiche « À valider avec un locuteur » tant qu’une personne qui parle luganda ne l’a pas confirmée.
 
 ## Prononciation
 
@@ -27,10 +27,10 @@ En Ouganda, on salue toujours avant de demander quoi que ce soit. Les salutation
 ## Politesse
 
 - **Ssebo** : monsieur. **Nnyabo** : madame. On les ajoute en fin de phrase par respect.
-- **Webale nnyo** : merci beaucoup.
+- **Weebale nnyo** : merci beaucoup.
 - **Nsonyiwa** : pardon, excusez-moi.
 - **Yee** : oui. **Nedda** : non.
-- **Kale** : d'accord, ok.
+- **Kale** : d’accord, ok.
 
 ## Le réflexe à garder
 
@@ -40,4 +40,4 @@ Salue, attends la réponse, puis seulement ensuite pose ta question. Même trois
 
 - Le matin : *Wasuze otya ?* puis *Nsuze bulungi*.
 - Dans la journée : *Osiibye otya ?* puis *Nsiibye bulungi*.
-- *Ssebo* et *Nnyabo* pour la politesse, *Webale nnyo* pour remercier.
+- *Ssebo* et *Nnyabo* pour la politesse, *Weebale nnyo* pour remercier.
